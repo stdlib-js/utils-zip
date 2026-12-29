@@ -4,7 +4,29 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-05)
+## Unreleased (2026-12-29)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`d57e39b`](https://github.com/stdlib-js/stdlib/commit/d57e39b88844ad74fd53e485860b5609628d4515) - handle empty input and reject out-of-range indices [(#17935)](https://github.com/stdlib-js/stdlib/pull/17935)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17934](https://github.com/stdlib-js/stdlib/issues/17934)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +34,7 @@
 
 <details>
 
+-   [`d57e39b`](https://github.com/stdlib-js/stdlib/commit/d57e39b88844ad74fd53e485860b5609628d4515) - **fix:** handle empty input and reject out-of-range indices [(#17935)](https://github.com/stdlib-js/stdlib/pull/17935) _(by Abhay Siri A M)_
 -   [`513eef6`](https://github.com/stdlib-js/stdlib/commit/513eef6f9c2c70bff4dc3c0a719d4c6dbfe2e8a4) - **docs:** add missing space and fix punctuation [(#14226)](https://github.com/stdlib-js/stdlib/pull/14226) _(by Philipp Burckhardt)_
 
 </details>
@@ -24,8 +47,9 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
+-   Abhay Siri A M
 -   Philipp Burckhardt
 
 </section>
